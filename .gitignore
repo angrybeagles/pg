@@ -1,0 +1,17 @@
+# --- Local-only / machine-specific (never commit) ---
+
+# Postgres install prefix (build output: binaries, libs, extensions)
+/pg-install/
+
+# Live database cluster data (large, machine-specific, contains running DB state)
+/pgdata/
+
+# Postgres out-of-tree meson build directory (not covered by postgres' own .gitignore)
+/postgres/build/
+
+# pgvector compiled-dependency dir (not covered by pgvector's own .gitignore)
+/pgvector/.deps/
+
+# Editor / OS cruft
+*.swp
+.DS_Store
